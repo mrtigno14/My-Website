@@ -153,10 +153,10 @@ function App() {
           </div>
 
           <div className="singleCol social-media-icons">
-            <a href="https://github.com/mrtigno14" aria-label="GitHub">
+            <a href="https://github.com/mrtigno14" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <FontAwesomeIcon icon={faGithub} />
             </a>
-            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </div>
@@ -593,10 +593,10 @@ function App() {
           </div>
 
           <div className="social-media-icons">
-            <a href="https://github.com/mrtigno14" aria-label="GitHub">
+            <a href="https://github.com/mrtigno14" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
             <FontAwesomeIcon icon={faGithub} />
             </a>
-            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </div>
