@@ -18,7 +18,39 @@
 
 .navbar-logo {
   color: white;
-  font-size: 1.5em;
+  font-size: 1.3em;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.navbar-logo:hover {
+  color: #44BFBF;
+}
+
+/* Same "MT" monogram as the browser tab icon */
+.navbar-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #077A7A;
+  color: white;
+  font-size: 0.75em;
+  font-weight: 800;
+}
+
+/* Very narrow phones: keep only the badge so the menu buttons fit */
+@media (max-width: 359px) {
+  .navbar-logo-name {
+    display: none;
+  }
 }
 
 .navbar-right {
@@ -149,7 +181,8 @@ body.dark-mode .navbar {
   background-color: white;
 }
 
-body.dark-mode .navbar-links a:hover {
+body.dark-mode .navbar-links a:hover,
+body.dark-mode .navbar-logo:hover {
   color: #44BFBF;
 }
 

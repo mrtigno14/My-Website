@@ -5,7 +5,7 @@ import emailjs from 'emailjs-com';
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
-import { faLaptop, faScrewdriver, faDesktop } from '@fortawesome/free-solid-svg-icons';
+import { faLaptop, faScrewdriver, faDesktop, faMasksTheater } from '@fortawesome/free-solid-svg-icons';
 import { faCss3Alt, faPhp, faJsSquare } from '@fortawesome/free-brands-svg-icons';
 
 import Navbar from './components/Navbar';
@@ -127,6 +127,7 @@ function App() {
   return  (
     <div className="App">
       <Navbar />
+      <main>
 
       
       <div id="home" className={`home-container fade-in ${visibleSections.includes('home') ? 'visible' : ''}`}>
@@ -152,10 +153,10 @@ function App() {
           </div>
 
           <div className="singleCol social-media-icons">
-            <a href="https://github.com/mrtigno14">
+            <a href="https://github.com/mrtigno14" aria-label="GitHub">
             <FontAwesomeIcon icon={faGithub} />
             </a>
-            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a">
+            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" aria-label="LinkedIn">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </div>
@@ -191,7 +192,7 @@ function App() {
           
         <div className="aboutme-content">
           Hello! I'm Marc Russel Tigno, a Computer Engineering graduate from Adamson University based in the Philippines.<br /><br />
-          Gaming has been a part of me since childhood. I'd spend hours playing on my PSP that is a gift from my dad, or on my old potato laptop, and I'd lose track of time entirely at the local computer cafe, to the point where my mom would have to physically drag me out and give me a full sermon on the way home. Those are some of my favorite memories.<br /><br />
+          Gaming has been a part of me since childhood. I'd spend hours playing on the PSP my dad gave me, or on my old potato laptop, and I'd lose track of time entirely at the local computer cafe, to the point where my mom would have to physically drag me out and give me a full sermon on the way home. Those are some of my favorite memories.<br /><br />
           I really enjoyed watching PewDiePie growing up, especially his horror playthroughs, and he's still one of my biggest inspirations. Making my own game was actually a dream of mine since I was young, so I tried building one myself, but it didn't go well. I had no idea how complex game development really was and thought it would be a lot simpler than it actually is. These days, I still hold on to that same dream, and everything I've learned in university has given me the foundation I was missing back then. It'll take time, but I have the determination to see it through and make my younger self proud.<br /><br />
           I'm still learning the skills I need to build my first game. Alongside that, I work in QA testing and have a background in web development, including projects like an eCommerce site I built from scratch. I'm driven by a simple goal: to create something that sticks with people the way games have always stuck with me.
         </div>
@@ -311,17 +312,63 @@ function App() {
         <div className="content4">
 
         <div className="projects-container2">
-        
         <div className="projects-content">
 
         <div className="projects-image">
-          <img src="/KoyukiNft.png" alt="KoyukiNft" />
+          <img src="/saucedemo-report.png" alt="Playwright test report showing 15 of 15 tests passed" />
+        </div>
+
+          <br></br>
+
+        <div className="projects-content2">
+        <center><h2 className="h4"><b>Saucedemo Test Automation</b></h2></center>
+        <br></br>
+          This test automation project uses Playwright to check the login, cart and checkout flows of saucedemo.com, a demo online store.
+          It follows the Page Object Model, so each page's locators and actions live in their own class, separate from the tests. All 5 tests run in Chromium, Firefox and WebKit, and GitHub Actions runs them automatically on every push.
+        </div>
+
+        {/* Tech Stack Section */}
+        <div className="tech-stack">
+              <center><h3 className="h5"><b>Tech Stack</b></h3></center>
+              <div className="tech-icons">
+                <div className="tech-icon">
+                  <FontAwesomeIcon icon={faMasksTheater} />&nbsp;Playwright
+                </div>
+                <div className="tech-icon">
+                  <FontAwesomeIcon icon={faJsSquare} />&nbsp;JavaScript
+                </div>
+              </div><div className="tech-icons">
+                <div className="tech-icon">
+                  <FontAwesomeIcon icon={faGithub} />&nbsp;GitHub Actions
+                </div>
+              </div>
+        </div>
+
+        {/* Test Runs and Source Buttons */}
+        <div className="button-group">
+          <a href="https://github.com/mrtigno14/saucedemo-portfolio/actions" target="_blank" rel="noopener noreferrer">
+            <button className="demo-button">Test Runs</button>
+          </a>
+          <a href="https://github.com/mrtigno14/saucedemo-portfolio" target="_blank" rel="noopener noreferrer">
+            <button className="source-button">Source</button>
+          </a>
+        </div>
+
+        </div>
+        </div>
+
+        <div className="projects-container2">
+
+        <div className="projects-content">
+
+        <div className="projects-image">
+          <img src="/KoyukiNft.webp" alt="KoyukiNft" />
         </div>
 
           <br></br>
           
         <div className="projects-content2">
-        <center><h4><b>Nihahaha Coin Minting Site</b></h4></center>
+        <center><h2 className="h4"><b>Nihahaha Coin Minting Site</b></h2></center>
         <br></br>
           The Nihahaha-Coin Minting Platform was developed as a project requirement for the Arbitrum Developer's bootcamp certification. 
           It serves as a user-friendly solution for minting and staking an ERC-20 token named Nihahaha-Coin, offering participants an accessible pathway to cryptocurrency creation and staking within the Arbitrum ecosystem.
@@ -329,7 +376,7 @@ function App() {
         
         {/* Tech Stack Section */}
         <div className="tech-stack">
-              <center><h5><b>Tech Stack</b></h5></center>
+              <center><h3 className="h5"><b>Tech Stack</b></h3></center>
               <div className="tech-icons">
                 <div className="tech-icon">
                   <span className="tech-icon-badge"><img src="/typescript.svg" alt="TypeScript" /></span>TypeScript
@@ -382,7 +429,7 @@ function App() {
         </div>
         
         <div className="projects-content3">
-        <center><h4><b>Database Admin</b></h4></center>
+        <center><h2 className="h4"><b>Database Admin</b></h2></center>
         <br></br>
         
           The Database Admin application is a windows executable platform for desktop only.
@@ -394,7 +441,7 @@ function App() {
         
         {/* Tech Stack Section */}
         <div className="tech-stack">
-              <center><h5><b>Tech Stack</b></h5></center>
+              <center><h3 className="h5"><b>Tech Stack</b></h3></center>
               <div className="tech-icons">
                 <div className="tech-icon">
                 <span className="tech-icon-badge"><img src="/csharp.svg" alt="C#" /></span>C Sharp
@@ -446,7 +493,7 @@ function App() {
         
 
         <div className="projects-content4">
-        <center><h4><b>eCommerce Website</b></h4></center>
+        <center><h2 className="h4"><b>eCommerce Website</b></h2></center>
         <br></br>
         
         This eCommerce website is designed for a client's vape products business, featuring a product display and an integrated inventory management system. 
@@ -458,7 +505,7 @@ function App() {
 
         {/* Tech Stack Section */}
         <div className="tech-stack">
-              <center><h5><b>Tech Stack</b></h5></center>
+              <center><h3 className="h5"><b>Tech Stack</b></h3></center>
               <div className="tech-icons">
                 <div className="tech-icon">
                   <FontAwesomeIcon icon={faCss3Alt} />&nbsp;CSS
@@ -471,9 +518,6 @@ function App() {
 
         {/* Demo and Source Buttons */}
         <div className="button-group">
-          <a href="http://relxnovelty-sdl.infinityfreeapp.com/" target="_blank" rel="noopener noreferrer">
-            <button className="demo-button">Demo</button>
-          </a>
           <a href="https://github.com/mrtigno14/E-commerce-Website" target="_blank" rel="noopener noreferrer">
             <button className="source-button">Source</button>
           </a>
@@ -541,16 +585,18 @@ function App() {
 
 
 
+      </main>
+
         <div className="bot-navbar-container">
           <div className="nav-left">
           Copyright © 2026. All rights are reserved
           </div>
 
           <div className="social-media-icons">
-            <a href="https://github.com/mrtigno14">
+            <a href="https://github.com/mrtigno14" aria-label="GitHub">
             <FontAwesomeIcon icon={faGithub} />
             </a>
-            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a">
+            <a href="https://www.linkedin.com/in/marc-russel-tigno-a7b34423a" aria-label="LinkedIn">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </div>
