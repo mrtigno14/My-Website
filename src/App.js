@@ -147,8 +147,8 @@ function App() {
           </div>
 
           <div className="little-about">
-            With a background in web development and PC hardware, I'm now pursuing my true passion in game development.
-            I'm currently learning Unity to build my first game, a horror title inspired by my lifelong love of gaming.
+            With a background in QA testing, web development and PC hardware, I'm now pursuing my true passion in game development.
+            I'm learning the skills I need to build my first game, turning a lifelong love of gaming into something I can create.
           </div>
 
           <div className="singleCol social-media-icons">
@@ -192,8 +192,8 @@ function App() {
         <div className="aboutme-content">
           Hello! I'm Marc Russel Tigno, a Computer Engineering graduate from Adamson University based in the Philippines.<br /><br />
           Gaming has been a part of me since childhood. I'd spend hours playing on my PSP that is a gift from my dad, or on my old potato laptop, and I'd lose track of time entirely at the local computer cafe, to the point where my mom would have to physically drag me out and give me a full sermon on the way home. Those are some of my favorite memories.<br /><br />
-          I really enjoyed watching PewDiePie growing up, especially his horror playthroughs, and that's what inspired me to make my first game a horror title. Making my own game was actually a dream of mine since I was young, so I tried building one myself, but it didn't go well. I had no idea how complex game development really was and thought it would be a lot simpler than it actually is. These days, I still hold on to that same dream, and everything I've learned in university has given me the foundation I was missing back then. It'll take time, but I have the determination to see it through and make my younger self proud.<br /><br />
-          I'm currently learning Unity and actively building that game. Alongside that, I have a background in web development and have built projects like an eCommerce site from scratch. I'm driven by a simple goal: to create something that sticks with people the way games have always stuck with me.
+          I really enjoyed watching PewDiePie growing up, especially his horror playthroughs, and he's still one of my biggest inspirations. Making my own game was actually a dream of mine since I was young, so I tried building one myself, but it didn't go well. I had no idea how complex game development really was and thought it would be a lot simpler than it actually is. These days, I still hold on to that same dream, and everything I've learned in university has given me the foundation I was missing back then. It'll take time, but I have the determination to see it through and make my younger self proud.<br /><br />
+          I'm still learning the skills I need to build my first game. Alongside that, I work in QA testing and have a background in web development, including projects like an eCommerce site I built from scratch. I'm driven by a simple goal: to create something that sticks with people the way games have always stuck with me.
         </div>
 
       </div>
